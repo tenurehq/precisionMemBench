@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 0,
+  "workspaces": {
+    "": {
+      "name": "counterparts-pmb-wrapper",
+      "dependencies": {
+        "counterparts": "0.4.2",
+        "counterparts-model-potion": "0.1.0",
+      },
+    },
+  },
+  "packages": {
+    "counterparts": ["counterparts@0.4.2", "", { "dependencies": { "counterparts-model-potion": "^0.1.0" }, "bin": { "counterparts": "src/adapters/cli/bin/counterparts.mjs", "counterparts-mcp": "src/adapters/mcp/bin/serve.mjs", "counterparts-hook": "src/adapters/claude-code/bin/hook.mjs", "counterparts-dashboard": "src/adapters/dashboard/bin/dashboard.mjs" } }, "sha512-UdYr1bKwadlz2zkY/e7V0vnx7h6V54jCYHmQw/1lzZm3IPICGzH+jx8Q1IMPhMpEUPstCzEWRPn7mUaabOtf2w=="],
+
+    "counterparts-model-potion": ["counterparts-model-potion@0.1.0", "", {}, "sha512-6J3VEh1sV02rXF4uEkybDt3h9FZ/moMznzboGckjA8Z1GJn+47qTF5v3YWvpLFuOpmXi0m/6JQvXTbIP1QV2aQ=="],
+  }
+}

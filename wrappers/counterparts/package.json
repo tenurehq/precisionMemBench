@@ -1,0 +1,9 @@
+{
+  "name": "counterparts-pmb-wrapper",
+  "private": true,
+  "description": "Pins the Counterparts package the PrecisionMemBench wrapper runs.",
+  "dependencies": {
+    "counterparts": "0.4.2",
+    "counterparts-model-potion": "0.1.0"
+  }
+}
