@@ -1,0 +1,14 @@
+# docker-compose.yml
+# No infrastructure services: the store is SQLite inside the container, the embedder is local.
+services:
+  counterparts:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # refuse any store nobody named; the wrapper names one per user under COUNTERPARTS_DATA_ROOT
+      - COUNTERPARTS_REQUIRE_EXPLICIT_DIR=1
+      - COUNTERPARTS_DATA_ROOT=/data
+      - COUNTERPARTS_VERSION=0.4.2
+    tmpfs:
+      - /data:uid=10001
