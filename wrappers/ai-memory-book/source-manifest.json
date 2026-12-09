@@ -1,0 +1,142 @@
+{
+  "commit": "38c4b88d9efb908f879e18f7a097aa8bbe15e8a9",
+  "files": {
+    "LICENSE": {
+      "bytes": 1065,
+      "sha256": "1ac59ce409c390d94825071ca9805223edb907e993df58a2e8efdb3b4ae7bbac"
+    },
+    "README.md": {
+      "bytes": 27551,
+      "sha256": "51f447b22edd85bf622a3b2e9492fc90ba28d97251f7f76b245cf4749177602d"
+    },
+    "pyproject.toml": {
+      "bytes": 1296,
+      "sha256": "6fc7e3d3a1e1afbfd5230e6a319070fae4e5fa70baa2a808fc9536645d1eaa11"
+    },
+    "src/memory_book/__init__.py": {
+      "bytes": 569,
+      "sha256": "aa31fe48ed04c8878e13536813d1f3332a0e07203c2568f90ffaefea7ba14738"
+    },
+    "src/memory_book/__main__.py": {
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "src/memory_book/_native.c": {
+      "bytes": 31700,
+      "sha256": "e0189243908da1035181911244301083877f44502064f8435ff3ce6363f88aad"
+    },
+    "src/memory_book/_native_excerpt.h": {
+      "bytes": 18651,
+      "sha256": "973e1c0490b2287e117c9b67b2b27f39105996b27e11317085226e1da0d5dab2"
+    },
+    "src/memory_book/_native_lexical.h": {
+      "bytes": 3743,
+      "sha256": "9e97f50d818cbdd8db61462e1f5d5b73ba82a871815d92a1403a64855d62913f"
+    },
+    "src/memory_book/_native_rank.h": {
+      "bytes": 27545,
+      "sha256": "6f21ef972190dc65545e0b9109ab6b529881fbe1e8be3acb198441c95a1f320c"
+    },
+    "src/memory_book/_native_segmentation.h": {
+      "bytes": 49237,
+      "sha256": "c0360b03583067e53509b822c34ec544d4dd4c218e9d1a2638df7a1803c503e6"
+    },
+    "src/memory_book/_native_source.h": {
+      "bytes": 22659,
+      "sha256": "ff0fba96f09dfe103887b564e68f987b3840431c2d569558f204e29ec1c1bc5e"
+    },
+    "src/memory_book/_text_backend.py": {
+      "bytes": 1044,
+      "sha256": "b8268cbc11d49be34fa83e1c8d7a46b481f2caf159ab7f4425f8198e76063b45"
+    },
+    "src/memory_book/aml.py": {
+      "bytes": 21955,
+      "sha256": "aeb271c839604e093d855c0131a1047e65e7e9e3aba03d0c3994ccef61d31004"
+    },
+    "src/memory_book/cli.py": {
+      "bytes": 29573,
+      "sha256": "5c7e8d571d0fd641d142dec00f73ed8fd7d2e224515e673beecfc018b8f53947"
+    },
+    "src/memory_book/clients.py": {
+      "bytes": 31578,
+      "sha256": "b1329fb564acc79a14e2d281bae0687224d63323ac129aa602899a4d0f0b576c"
+    },
+    "src/memory_book/context_budget.py": {
+      "bytes": 2501,
+      "sha256": "cab5bb22c729a56ab7a0b8464beabe0f619bbcc9219c22246c47367a2b2014d9"
+    },
+    "src/memory_book/directory.py": {
+      "bytes": 14577,
+      "sha256": "019d1b06482c2287cc5f192d44d2a379753f83910a1945dd3ad77834bbfb9e6d"
+    },
+    "src/memory_book/evidence_pack.py": {
+      "bytes": 10271,
+      "sha256": "bed65c5356196e980765f6fc5ed3a69bffd05c089a3134bdce1efdde5f6f6fdf"
+    },
+    "src/memory_book/formats.py": {
+      "bytes": 173,
+      "sha256": "9b03524f6ae77aa1f0b73b4b74266da506421919135a6975ea692cac30eb48d1"
+    },
+    "src/memory_book/importers.py": {
+      "bytes": 24838,
+      "sha256": "aa5c0ab87f4727762f9e69af7cf2ea539f0c1ab73bf8f524714a2935356ffcc8"
+    },
+    "src/memory_book/integration.py": {
+      "bytes": 14832,
+      "sha256": "ea0447b2e04c266b3a269315f1c11c4b2d9fba14eb9e2702cd7368413df301ff"
+    },
+    "src/memory_book/maintenance.py": {
+      "bytes": 14121,
+      "sha256": "a9fb2d53b2afc7fcf8347750118b6f581dbdd80dbb270f1808daa14af73ba7ba"
+    },
+    "src/memory_book/mcp_server.py": {
+      "bytes": 26378,
+      "sha256": "e438d4769fda40a993580324ff695cdddade2c881a5cb1db05b17687e6ced8c4"
+    },
+    "src/memory_book/paths.py": {
+      "bytes": 1326,
+      "sha256": "d7865c48e2c09eca14c00b20efd306f591d3876fa5c19ba39c2716eb09be7137"
+    },
+    "src/memory_book/scope.py": {
+      "bytes": 742,
+      "sha256": "58eeaf7257b65275550507582ee25a62aaf19734bceb6f6cc253cf4febb60f2c"
+    },
+    "src/memory_book/segmentation.py": {
+      "bytes": 8994,
+      "sha256": "4eb0eb70fc3a0751a511811fcf54a147e78a427d93a719cda060cc01c0aa6f8b"
+    },
+    "src/memory_book/semantic.py": {
+      "bytes": 16542,
+      "sha256": "76aaaf40144146c5b3e6c542c1a3dedcad1a19f78d654da613dc085586bec6fd"
+    },
+    "src/memory_book/service.py": {
+      "bytes": 12568,
+      "sha256": "2ab8da2433fb3573547f8c16fb0fccaa0493da5ba001d18d74b5da3622cc0c3a"
+    },
+    "src/memory_book/static/index.html": {
+      "bytes": 60670,
+      "sha256": "4d8b699a28d9d4868754da598a483a6b6cf1174840adfa5d218580e475900a45"
+    },
+    "src/memory_book/store.py": {
+      "bytes": 184779,
+      "sha256": "7e8157f651204fcbad01e28fb968d8bb22957b8c578189bb36ce4ac981aba8a1"
+    },
+    "src/memory_book/sync.py": {
+      "bytes": 39799,
+      "sha256": "bd149afe6bb93594cfb64bcfd908eb358fb31b3e2c0ca741edac72d705b64372"
+    },
+    "src/memory_book/text.py": {
+      "bytes": 23099,
+      "sha256": "b27b2a4992d1530736b502f00d80b6c442ccaca534b16c1eb6a750e31436b6c7"
+    },
+    "src/memory_book/token_budget.py": {
+      "bytes": 33194,
+      "sha256": "910de5a73eecbf3b6ebde521c2a274f3d31ba251a90f12a46abd3e0f3d2dbfce"
+    },
+    "src/memory_book/web.py": {
+      "bytes": 14229,
+      "sha256": "dc3be1b8dda2f46c6dc8312e64e4b7f9c1a1cc2fca15bbba639c71c8d04f34d1"
+    }
+  },
+  "repository": "Afloat16/AI-Memory-Book"
+}

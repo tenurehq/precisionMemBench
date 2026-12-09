@@ -1,0 +1,12 @@
+{
+  "platform": "linux/amd64",
+  "python_abi": "cp312",
+  "base_image": "python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+  "base_image_amd64_manifest": "sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d",
+  "base_image_source": "https://hub.docker.com/v2/repositories/library/python/tags/3.12-slim-bookworm",
+  "provider_commit": "38c4b88d9efb908f879e18f7a097aa8bbe15e8a9",
+  "service_sha256": "667ad0851a83196578e62fad3de80da071565f6c49834a73b97995cd7f217307",
+  "benchmark_commit": "61a712a1754e7d27b6dee42da32a2c214b003ece",
+  "node": "24.22.3",
+  "text_backend": "python"
+}
