@@ -1,0 +1,19 @@
+{
+  "benchmark_commit": "61a712a1754e7d27b6dee42da32a2c214b003ece",
+  "files": {
+    ".dockerignore": "919be299687fa5c0422c99f851aa5ec5fd09115779a316f17c500cde210faa1c",
+    "Dockerfile": "e5e92c6ee9d5ed1ba5f5a1044db9703519de42b99fb2c8bf3e9c95f831513d60",
+    "SUBMISSION.md": "6f84ce159acec922a0981cf82a37b9c2e5a8a1cc9d54a063fde6eca26393db9f",
+    "ai_memory_book_service.py": "667ad0851a83196578e62fad3de80da071565f6c49834a73b97995cd7f217307",
+    "dependency-lock.json": "4c8684776c3a31a44f1f5a8c5366863fdb500e3defa4522fbd33dd003d27e12d",
+    "docker-compose.yml": "672aea2549200eacabee007e1d7bf5a672e7b900d2361f76f5e98e90a4d20545",
+    "fetch_source.py": "ea576488e7efec4cecd8ca22c918b21d61353d3943ff61ba0fdc963adb76525b",
+    "providers_config.json": "6022843edfe1fafe6d91e06179d9098fda1bbfa80cb85af4a93bc0bb00189d8d",
+    "requirements.lock": "b3b7e7292ff7d28a75b90a2e381fc813aa0aaa0c9da410b6f916256d92f6e925",
+    "run_official.py": "09d1814e783e90ddd33e5ca3385098990b50e2bad6d696842b2bc1ed8215a6f2",
+    "runtime-lock.json": "7d2c54777b2e504c844cd849852a4fc9913768b1029fd70e8225cc32671081c9",
+    "source-manifest.json": "7e6f1ac3bff786ac2ffd41075fe6dde9b65628008d0747ebdc1b0b2fdd841a39",
+    "tests/test_run_official.py": "7d31a1052bf18a7068d533757d118f2b4056e527662c5d7a32ddabf46e001f19"
+  },
+  "provider_commit": "38c4b88d9efb908f879e18f7a097aa8bbe15e8a9"
+}
