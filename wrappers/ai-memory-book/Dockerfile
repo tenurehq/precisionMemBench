@@ -13,7 +13,7 @@ RUN python fetch_source.py /opt/ai-memory-book \
     && python -m pip check
 
 COPY ai_memory_book_service.py ./
-RUN python -c 'import hashlib; from pathlib import Path; assert hashlib.sha256(Path("ai_memory_book_service.py").read_bytes()).hexdigest() == "667ad0851a83196578e62fad3de80da071565f6c49834a73b97995cd7f217307"' \
+RUN python -c 'import hashlib; from pathlib import Path; assert hashlib.sha256(Path("ai_memory_book_service.py").read_bytes()).hexdigest() == "3f810ad229637210dd77dbbed941384663dd7468dc99091c1a4ca6c90df20641"' \
     && python -c 'from memory_book import MemoryBook; from memory_book._text_backend import BACKEND_NAME; assert BACKEND_NAME == "python"; from ai_memory_book_service import PrecisionMemStore; s = PrecisionMemStore(); s.close()' \
     && python fetch_source.py /opt/ai-memory-book --verify-only
 

@@ -20,8 +20,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 BENCHMARK_COMMIT = "61a712a1754e7d27b6dee42da32a2c214b003ece"
-PROVIDER_COMMIT = "38c4b88d9efb908f879e18f7a097aa8bbe15e8a9"
-SERVICE_SHA256 = "667ad0851a83196578e62fad3de80da071565f6c49834a73b97995cd7f217307"
+PROVIDER_COMMIT = "23cc46f55faa228ea8d5fca94ec7df01918e599e"
+SERVICE_SHA256 = "3f810ad229637210dd77dbbed941384663dd7468dc99091c1a4ca6c90df20641"
 PROVIDER = "ai-memory-book"
 SUITES = (
     ("single-turn", "src/retrieval.external.eval.test.ts", "retrieval-report-ai-memory-book.json"),

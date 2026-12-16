@@ -11,7 +11,7 @@ import urllib.request
 
 
 ROOT = Path(__file__).resolve().parent
-PROVIDER_COMMIT = "38c4b88d9efb908f879e18f7a097aa8bbe15e8a9"
+PROVIDER_COMMIT = "23cc46f55faa228ea8d5fca94ec7df01918e599e"
 
 
 def source_manifest() -> dict:
@@ -62,7 +62,7 @@ def fetch(destination: Path) -> dict:
             raise ValueError(f"downloaded source failed integrity check: {name}")
         return name, data
 
-    # The entire selected source tree is under one MB. Validate every response
+    # Validate all selected source responses
     # before writing any source; no repository archive/history is downloaded.
     with ThreadPoolExecutor(max_workers=4) as pool:
         downloaded = list(pool.map(download, manifest["files"].items()))

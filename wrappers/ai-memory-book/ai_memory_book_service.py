@@ -16,6 +16,7 @@ import threading
 from typing import Any
 
 from memory_book import MemoryBook
+from memory_book.topic_recall import recall
 from memory_book.store import MAX_SESSION_CHARS
 
 
@@ -66,6 +67,7 @@ class PrecisionMemStore:
         self._next_session = 0
         self._belief_sessions: dict[tuple[str, str], str] = {}
         self._session_beliefs: dict[tuple[str, str], str] = {}
+        self._labels: dict[tuple[str, str], tuple[str, ...]] = {}
         self._chapters: dict[tuple[str, str | None], str] = {}
         with MemoryBook(self.path):
             pass
@@ -102,7 +104,8 @@ class PrecisionMemStore:
                 session = f"memory-{self._next_session:012d}"
             # The only searchable input is the supplied text. The official
             # runner already serializes canonical names/aliases into that text.
-            # Other metadata is neither copied into content nor interpreted.
+            # Aliases are supplied to the topic API separately. The provider
+            # only uses labels corroborated by its visible source text.
             with MemoryBook(self.path) as book:
                 receipt = book.ingest({
                     "project": project,
@@ -113,6 +116,7 @@ class PrecisionMemStore:
                     "title": "Memory",
                     "messages": [{"role": "user", "content": text}],
                 })
+            self._labels[(project, session)] = tuple(request.get("aliases", ()))
             self._belief_sessions[key] = session
             self._session_beliefs[(project, session)] = belief
             self._chapters[(project, scope)] = receipt["chapter_id"]
@@ -136,7 +140,8 @@ class PrecisionMemStore:
             if limit == 0 or ("scope" in request and chapter is None):
                 return {"results": []}
             with MemoryBook(self.path) as book:
-                native = book.recall(query, project=project, chapter=chapter, limit=limit)
+                native = recall(book, query, project=project, chapter=chapter,
+                                labels=self._labels, limit=limit)
             results = []
             seen = set()
             for hit in native["results"]:
@@ -165,6 +170,7 @@ class PrecisionMemStore:
             self._belief_sessions.clear()
             self._session_beliefs.clear()
             self._chapters.clear()
+            self._labels.clear()
             self._next_session = 0
         return {"ok": True}
 
