@@ -18,6 +18,7 @@
 
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import type { Belief } from "../types/belief.js";
 
 interface ProviderConfigJson {
@@ -31,7 +32,7 @@ interface ProviderConfigJson {
 }
 
 const CONFIG_PATH = resolve(
-  new URL(".", import.meta.url).pathname,
+  fileURLToPath(new URL(".", import.meta.url)),
   "../../providers.config.json",
 );
 
