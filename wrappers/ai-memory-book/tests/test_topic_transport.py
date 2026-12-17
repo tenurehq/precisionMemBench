@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from memory_book import MemoryBook
-from memory_book.topic_recall import recall
+from memory_book.named_recall import recall
 
 SPEC = importlib.util.spec_from_file_location(
     "topic_transport", Path(__file__).parents[1] / "ai_memory_book_service.py"
@@ -48,7 +48,7 @@ class TopicTransportTests(unittest.TestCase):
                 "frost protection",
                 labels=self.store._labels,
                 project=project,
-                chapter=self.store._chapters[project, "cards"],
+                task_id=service._identity("scope_", "cards"),
                 limit=20,
             )
         expected = [

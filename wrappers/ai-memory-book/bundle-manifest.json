@@ -2,19 +2,19 @@
   "benchmark_commit": "61a712a1754e7d27b6dee42da32a2c214b003ece",
   "files": {
     ".dockerignore": "919be299687fa5c0422c99f851aa5ec5fd09115779a316f17c500cde210faa1c",
-    "Dockerfile": "02221f58b804efa5b559313cdeac5e927e5f3774dde82ab95291855d7b8f3876",
-    "SUBMISSION.md": "5b4251ff2045c2e7b56fe2535014af37fc4ee510ebfd909ae138b6f4be01b46c",
-    "ai_memory_book_service.py": "3f810ad229637210dd77dbbed941384663dd7468dc99091c1a4ca6c90df20641",
+    "Dockerfile": "52ee3fca1d835cc73cdc5f0e23388086e1d963b40d940eaca8c634f27e348ba8",
+    "SUBMISSION.md": "0e61d585011863cdd73e019847219797981f885dffe35f88c79e15bb5531b7a7",
+    "ai_memory_book_service.py": "14d998c53ecffe5e64ebc9748c7b882a4beac66df07ce42df3b3249d9522534d",
     "dependency-lock.json": "4c8684776c3a31a44f1f5a8c5366863fdb500e3defa4522fbd33dd003d27e12d",
     "docker-compose.yml": "672aea2549200eacabee007e1d7bf5a672e7b900d2361f76f5e98e90a4d20545",
-    "fetch_source.py": "e6e8ab8ef3b1859c8df0269051d3968c89d2e9520dce50fdafcd64acd29e89fe",
+    "fetch_source.py": "b94af1e8469c97b0fa254440ea0c5209c2650f625a35a0864d97b8328a2ab744",
     "providers_config.json": "6022843edfe1fafe6d91e06179d9098fda1bbfa80cb85af4a93bc0bb00189d8d",
     "requirements.lock": "b3b7e7292ff7d28a75b90a2e381fc813aa0aaa0c9da410b6f916256d92f6e925",
-    "run_official.py": "580db172283f8ba94f023f83010342eccf31c00b04a652e327fa8f3266e2dfac",
-    "runtime-lock.json": "0e52caa9c4aa284fbfe9b5d88d7e2d60fee90a45999f07628d1f45a2344c1316",
-    "source-manifest.json": "2f5ab6709f9c48c5525c33407e48571a11768b45e862cc5a5ea28211e32dae4d",
+    "run_official.py": "9885425968580cd2838e776f1242f3ef912330ce7e84827090665bc39a8c99f2",
+    "runtime-lock.json": "980be0adcc182a876bfc978835b86d5ba7cee7092b45711993055bf770b51711",
+    "source-manifest.json": "efd7c2da193e783d114cfe8ad4d96a777767d3f38d7fa760c6fce74195b117df",
     "tests/test_run_official.py": "7d31a1052bf18a7068d533757d118f2b4056e527662c5d7a32ddabf46e001f19",
-    "tests/test_topic_transport.py": "0eb17db6f5640fae87a690e5ce51ae4c131cb24cf6d77d378afe6bd24c7de3d6"
+    "tests/test_topic_transport.py": "722deeec4d8b6d1216391fbcccc3b005dcef75931c28cbd4ff27bab62cb1b4ed"
   },
-  "provider_commit": "23cc46f55faa228ea8d5fca94ec7df01918e599e"
+  "provider_commit": "ec51cade7a953f55f40c7a528c7c5184dcf6d9bf"
 }

@@ -1,7 +1,7 @@
 """Thin PrecisionMemBench HTTP adapter for the unmodified MemoryBook API.
 
 No benchmark fixtures, labels, expected answers, or scorer are imported here.
-Run ``python -m benchmarks.precisionmem_service`` for the three-endpoint service.
+Run ``python ai_memory_book_service.py`` for the three-endpoint service.
 FastAPI and Uvicorn are optional transport dependencies; the store needs neither.
 """
 
@@ -16,7 +16,7 @@ import threading
 from typing import Any
 
 from memory_book import MemoryBook
-from memory_book.topic_recall import recall
+from memory_book.named_recall import recall
 from memory_book.store import MAX_SESSION_CHARS
 
 
@@ -104,7 +104,7 @@ class PrecisionMemStore:
                 session = f"memory-{self._next_session:012d}"
             # The only searchable input is the supplied text. The official
             # runner already serializes canonical names/aliases into that text.
-            # Aliases are supplied to the topic API separately. The provider
+            # Aliases are supplied to the named lookup API separately. The provider
             # only uses labels corroborated by its visible source text.
             with MemoryBook(self.path) as book:
                 receipt = book.ingest({
@@ -140,8 +140,11 @@ class PrecisionMemStore:
             if limit == 0 or ("scope" in request and chapter is None):
                 return {"results": []}
             with MemoryBook(self.path) as book:
-                native = recall(book, query, project=project, chapter=chapter,
-                                labels=self._labels, limit=limit)
+                native = recall(
+                    book, query, project=project,
+                    task_id=_identity("scope_", scope) if "scope" in request else None,
+                    labels=self._labels, limit=limit,
+                )
             results = []
             seen = set()
             for hit in native["results"]:
@@ -183,6 +186,7 @@ class PrecisionMemStore:
 
 def create_app():
     """Uvicorn application factory; no model, network client, or fixture access."""
+    import asyncio
     from fastapi import FastAPI, HTTPException
 
     store = PrecisionMemStore()
@@ -196,24 +200,31 @@ def create_app():
 
     app = FastAPI(title="AI-Memory-Book PrecisionMemBench adapter", lifespan=lifespan)
     app.state.memory = store
+    # Queue all operations before dispatch to the worker pool, so worker
+    # scheduling cannot reorder calls that already entered the same queue.
+    queue = asyncio.Lock()
+
+    async def dispatch(method, *args):
+        async with queue:
+            return await asyncio.to_thread(method, *args)
 
     @app.post("/add")
-    def add(payload: dict[str, Any]):
+    async def add(payload: dict[str, Any]):
         try:
-            return store.add(payload)
+            return await dispatch(store.add, payload)
         except ValueError as exc:
             raise HTTPException(status_code=422, detail=str(exc)) from exc
 
     @app.post("/search")
-    def search(payload: dict[str, Any]):
+    async def search(payload: dict[str, Any]):
         try:
-            return store.search(payload)
+            return await dispatch(store.search, payload)
         except ValueError as exc:
             raise HTTPException(status_code=422, detail=str(exc)) from exc
 
     @app.delete("/reset")
-    def reset():
-        return store.reset()
+    async def reset():
+        return await dispatch(store.reset)
 
     return app
 

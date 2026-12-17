@@ -11,7 +11,7 @@ import urllib.request
 
 
 ROOT = Path(__file__).resolve().parent
-PROVIDER_COMMIT = "23cc46f55faa228ea8d5fca94ec7df01918e599e"
+PROVIDER_COMMIT = "ec51cade7a953f55f40c7a528c7c5184dcf6d9bf"
 
 
 def source_manifest() -> dict:
