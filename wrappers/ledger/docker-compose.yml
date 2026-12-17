@@ -1,0 +1,12 @@
+# docker-compose.yml
+# No infrastructure services: Ledger keeps its store in SQLite and runs its own embedding/reranker sidecar inside
+# the container. CPU only; nothing leaves the container after the build (HF_HUB_OFFLINE=1, no LLM, no API key).
+services:
+  ledger:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - LEDGER_PMB_MODE=ledger
+      - LEDGER_PMB_SOURCE=person
+      - LEDGER_PMB_WAIT_MS=7000
