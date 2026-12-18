@@ -1,5 +1,5 @@
 {
-  "commit": "ec51cade7a953f55f40c7a528c7c5184dcf6d9bf",
+  "commit": "aeb81a1e6021219d57b400f06710dee8f674cbd5",
   "files": {
     "LICENSE": {
       "bytes": 1065,
@@ -114,8 +114,8 @@
       "sha256": "e438d4769fda40a993580324ff695cdddade2c881a5cb1db05b17687e6ced8c4"
     },
     "src/memory_book/named_recall.py": {
-      "bytes": 4925,
-      "sha256": "0a7419e9a3b0230f9fe4a8ff800ea8aa5040aa99eef238dfccf58a15ff1df276"
+      "bytes": 5430,
+      "sha256": "0c7f2aed6902395e93dd830c9dce96455fc502bd9bca48bd9b31f7906b680c14"
     },
     "src/memory_book/ordered_notes.py": {
       "bytes": 13015,
@@ -178,16 +178,16 @@
       "sha256": "910de5a73eecbf3b6ebde521c2a274f3d31ba251a90f12a46abd3e0f3d2dbfce"
     },
     "src/memory_book/topic_catalog.py": {
-      "bytes": 8788,
-      "sha256": "d45023f72f41df587a98ae12ec063b2ccb705687b906c5398d07f7cfbd9614b1"
+      "bytes": 15384,
+      "sha256": "19bebb1ec4a9c74f0f2bccb0db4be5886c7f013ac9d4a61b4ec2f7e0d9eea2d3"
     },
     "src/memory_book/topic_recall.py": {
       "bytes": 5729,
       "sha256": "156e847cfd6a6a4766bc95082986bd85312a508c9c404a1625c22a3acf98be9b"
     },
     "src/memory_book/trajectory.py": {
-      "bytes": 16381,
-      "sha256": "15103ae67ee772d73dc531064ccb09dc04e11bf68e839aa6891f3cb4f354788f"
+      "bytes": 17942,
+      "sha256": "e953b434296e422b063714381782bf572ad2e6bc8f700308e9d929232220b51e"
     },
     "src/memory_book/web.py": {
       "bytes": 14229,

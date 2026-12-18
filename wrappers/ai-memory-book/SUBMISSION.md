@@ -6,7 +6,7 @@ AI-Memory-Book 0.14.0.dev1 (named recall, Python reference backend).
 
 https://github.com/Afloat16/AI-Memory-Book
 
-Development snapshot pinned at `ec51cade7a953f55f40c7a528c7c5184dcf6d9bf`.
+Development snapshot pinned at `aeb81a1e6021219d57b400f06710dee8f674cbd5`.
 Readable service in `ai_memory_book_service.py`, SHA-256
 `14d998c53ecffe5e64ebc9748c7b882a4beac66df07ce42df3b3249d9522534d`.
 
@@ -70,7 +70,7 @@ and is filtered before matching. A missing search scope searches all user
 tasks. Scope arrays, objects and explicit null are rejected. The registered
 adapter lets the upstream runner handle multi-scope searches and updates.
 
-The public [named lookup](https://github.com/Afloat16/AI-Memory-Book/blob/ec51cade7a953f55f40c7a528c7c5184dcf6d9bf/docs/named-recall.md)
+The public [named lookup](https://github.com/Afloat16/AI-Memory-Book/blob/aeb81a1e6021219d57b400f06710dee8f674cbd5/docs/named-recall.md)
 reads the in-memory project export from SQLite. It is designed for small,
 named notes and reads the first token as a canonical identifier. Dotted and
 hyphenated symbols and caller aliases corroborated in the text can match.
