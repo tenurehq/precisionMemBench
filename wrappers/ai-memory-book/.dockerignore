@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!requirements.lock
+!dependency-lock.json
+!source-manifest.json
+!fetch_source.py
+!ai_memory_book_service.py

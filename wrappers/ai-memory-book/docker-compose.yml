@@ -1,0 +1,18 @@
+services:
+  ai-memory-book:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:8080:8080"
+    init: true
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/openapi.json', timeout=2).close()"
+      interval: 2s
+      timeout: 3s
+      retries: 30
